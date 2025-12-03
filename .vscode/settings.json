@@ -1,0 +1,30 @@
+{
+    "files.associations": {
+        "main.h": "c",
+        "hx711.h": "c",
+        "stm32f4xx_hal.h": "c",
+        "type_traits": "c",
+        "compare": "c",
+        "delay.h": "c",
+        "stdio.h": "c",
+        "cstdint": "c",
+        "drv_usart1.h": "c",
+        "driverheader.h": "c",
+        "drv_usart2.h": "c",
+        "cstdarg": "c",
+        "array": "c",
+        "string": "c",
+        "string_view": "c",
+        "string.h": "c",
+        "drv_drv8833.h": "c",
+        "drv_ina219.h": "c",
+        "drv_w25q128.h": "c",
+        "api.h": "c",
+        "drv_usart3.h": "c",
+        "autotune.h": "c",
+        "algorithm": "c",
+        "pid.h": "c",
+        "tim.h": "c",
+        "timer.h": "c"
+    }
+}
